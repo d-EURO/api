@@ -1,4 +1,4 @@
-FROM node:lts-alpine
+FROM node:24-alpine
 
 # Pre-create /app/.api so the telegram/twitter persistence dir inherits node:node
 # ownership when bind-mounted as a Docker volume. Without this, Docker initialises
